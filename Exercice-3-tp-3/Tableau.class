@@ -1,0 +1,10 @@
+Êþº¾   C <
+      java/lang/Object <init> ()V  java/util/Scanner	 
+     java/lang/System in Ljava/io/InputStream;
+     (Ljava/io/InputStream;)V
+     nextInt ()I	 
+    out Ljava/io/PrintStream;      makeConcatWithConstants (II)Ljava/lang/String;
+    ! " # java/io/PrintStream println (Ljava/lang/String;)V % Tableau Code LineNumberTable main ([Ljava/lang/String;)V StackMapTable 
+SourceFile Tableau.java BootstrapMethods /  a pour carre  1
+ 2 3 4  5 $java/lang/invoke/StringConcatFactory ˜(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite; InnerClasses 8 %java/lang/invoke/MethodHandles$Lookup : java/lang/invoke/MethodHandles Lookup ! $           &        *· ±    '        	 ( )  &   z     7» Y² 	· L+¶ =>¢ "h`6² hº   ¶ „§ÿß±    '         	       0  6  *    þ  ú #  +    , -     0  . 6   
+  7 9 ; 
